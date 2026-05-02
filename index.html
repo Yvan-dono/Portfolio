@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>Yvan | Portfolio</title>
+</head>
+<body>
+
+<!-- ############################# -->
+<!-- Navigation->
+<!-- ############################# -->
+
+
+    <header>
+        <a href="" class="logo">Yvan's <span>Coding Adventure</span></a> <!-- Logo -->
+        <i id="menu-burger" class='bx bx-menu'></i> <!-- Icone de menu -->
+        <nav class="navigation"> 
+		<!-- Ancres pointant sur les différentes sections -->
+            <a href="#home" class="active">Accueil</a>
+            <a href="#about">À propos</a>
+            <a href="#projets">Projets</a>
+			<a href="#xp">Expérience professionnelle</a>
+			<a href="#formation">Formation</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+<!-- ############################# -->
+<!-- Section Accueil->
+<!-- ############################# -->
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, je suis</h3>
+            <h1>Yvan Nzokou Tankam</h1>
+            <h3>et je suis <span class="statut"></span></h3>
+            <p>Explorez mon portfolio autant que vous le souhaitez ! </p>
+            <div class="social-media">
+                <a  target="_blank" href="https://github.com/Yvan-dono"><i class='bx bxl-github' ></i></a>
+				<a  target="_blank" href="https://www.linkedin.com/in/nzokou-tankam-yvan-605247218/"><i class='bx bxl-linkedin-square'></i></a>
+            </div>
+        </div>
+        <div class="home-img">
+            <img src="./images/photo.png" alt="">
+        </div>
+    </section>
+
+<!-- ############################# -->
+<!-- Section À propos->
+<!-- ############################# -->
+
+
+<section class="about" id="about">
+    <div class="about-img">
+        <img src="./images/photo.png" alt="">
+    </div>
+
+    <div class="about-content">
+        <h2 class="section-title">À <span>Propos</span></h2>
+        <h3>Etudiant en Informatique biomédicale</h3>
+        <p>Issu d'un parcours en sciences pour la santé j'ai décidé de poursuivre mon cursus dans l'informatique appliquée à la santé afin de pouvoir utiliser l’informatique pour comprendre, analyser et améliorer la santé humaine. Mon parcours scolaire m'a permis de perfectionner mes compétences en analyse de données et développement web. Explorez mon portfolio pour découvrir mon travail. J'espère que vous apprécierez votre visite !</p>
+        <a href="https://github.com/Yvan-dono/CV.git" class="btn">Télégarger mon CV</a>
+    </div>
+
+</section>
+
+
+<!-- ############################# -->
+<!-- Section Projets->
+<!-- ############################# -->
+
+<section class="projets" id="projets">
+    <h2 class="section-title">Mes <span>projets</span></h2>
+
+    <div class="projets-container">
+        <div class="projets-box">
+            <img src="./images/HIV.jpg" alt="">
+            <div class="projets-layer">
+                <h4>Taux de mortalité liés au VIH par âge</h4>
+                <p>Projet personnel : <br>
+		           Ce projet analyse les taux de mortalité liés au VIH selon les continents et les âges afin d’identifier les principales disparités.
+                   Le jeu de données couvre les décès (pour 100 000 habitants) par pays, année et tranche d’âge de 1990 à 2017.
+				</p>
+                <a target="_blank" href="https://github.com/Yvan-dono/hiv-death-rates-by-age.git"><i class='bx bx-link-external' ></i></a>
+            </div>
+        </div>
+        <div class="projets-box">
+            <img src="./images/KNN.png" alt="">
+            <div class="projets-layer">
+                <h4>KNN : Choisir K</h4>
+                <p>Projet réalisé en groupe par Yvan, Mélissa et Sirine : <br>
+				   L’objectif de ce projet est de choisir automatiquement la valeur optimale du paramètre K pour un algorithme KNN afin d'obtenir les meilleurs performances de classifications.
+				</p>
+                <a target="_blank" href="https://github.com/Yvan-dono/ChooseK-KNN-.git"><i class='bx bx-link-external' ></i></a>
+            </div>
+        </div>
+        <div class="projets-box">
+            <img src="./images/VM.jpeg" alt="">
+            <div class="projets-layer">
+                <h4>Valeurs manquantes</h4>
+                <p>Projet réalisé en groupe par Yvan, Mélissa et Sirine : <br>
+				   L’objectif de ce projet est de tester méthodes pour gérer les valeurs manquantes et les appliquer sur un jeu de données réel pour ensuite comparer les résultats.
+				</p>
+                <a target="_blank" href="https://github.com/Yvan-dono/Missing-values.git"><i class='bx bx-link-external' ></i></a>
+            </div>
+        </div>
+        <div class="projets-box">
+            <img src="./images/recommandations.png" alt="">
+            <div class="projets-layer">
+                <h4>Recommandations de santé</h4>
+                <p>Projet personnel : <br>
+				   L'ojectif de ce projet est de réaliser une API REST permettant à l’utilisateur d'afficher une ou plusieurs recommandations de santé selon des critères.
+				</p>
+                <a target="_blank" href="https://github.com/Yvan-dono/Health-recommandations-API.git"><i class='bx bx-link-external' ></i></a>
+            </div>
+        </div>
+		<div class="projets-box">
+            <img src="./images/organes.png" alt="">
+            <div class="projets-layer">
+                <h4>Durée de survie</h4>
+                <p>Projet personnel : <br>
+				   L'ojectif de ce projet est de déterminer si le nombre de jours pendant lesquels un patient a survécu était influencé par l'organe affecté.
+				</p>
+                <a target="_blank" href="https://github.com/Yvan-dono/Survival-duration.git"><i class='bx bx-link-external' ></i></a>
+            </div>
+        </div>
+		<div class="projets-box">
+            <img src="./images/flashcards.jpg" alt="">
+            <div class="projets-layer">
+                <h4>Flashcards</h4>
+                <p>Projet personnel : <br>
+				   L'ojectif de ce projet est de réaliser une application web permettant aux utilisateurs de réviser à l'aide de cartes mémoires (flashcards).
+				   Les utilisateurs doivent pouvoir passer d'une carte à l'autre et obtenir des réponses en un clic.
+				</p>
+                <a target="_blank" href="https://github.com/Yvan-dono/Flashcards.git"><i class='bx bx-link-external' ></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- ############################# -->
+<!-- Section Expérience professionnelle->
+<!-- ############################# -->
+
+
+<section class="xp" id="xp">
+    <h2 class="section-title">Mes <span>Expériences professionnelles</span></h2>
+
+    <div class="xp-content">
+        <div class="xp-box">
+            <i class='bx bxs-briefcase-alt-2'></i>
+            <h3>Stagiaire technicien d'études cliniques</h3>
+            <p>Stage de 6 mois au sein de l'unité de recherche clinique du GHT Plaine de France (Hopitaux de Saint-Denis et de Gonesse).</p>
+			<a target="_blank" href="https://www.linkedin.com/in/nzokou-tankam-yvan-605247218/" class="btn">En savoir plus</a>
+ 
+        </div>
+        <div class="xp-box">
+            <i class='bx bxs-briefcase-alt-2'></i>
+            <h3>Stagiaire attaché de recherche clinique</h3>
+            <p>Stage découverte d'une semaine au sein de l'unité de recherche clinique de l'hôpital Avicenne.</p>
+			<a target="_blank" href="https://www.linkedin.com/in/nzokou-tankam-yvan-605247218/" class="btn">En savoir plus</a>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- ############################# -->
+<!-- Section Formation->
+<!-- ############################# -->
+
+
+<section class="formation" id="formation">
+    <h2 class="section-title">Mes <span>Formations</span></h2>
+
+    <div class="formation-content">
+        <div class="formation-box">
+            <i class='bx bxs-donate-heart'></i>
+            <h3>Licence Sciences pour la santé</h3>
+            <p>La licence Sciences pour la santé est une formation universitaire pluridisciplinaire qui sert généralement de porte d’entrée vers les métiers de la santé.
+			   Elle vise à donner une base solide en sciences fondamentales liées à la santé, tout en développant des compétences transversales (méthodologie, analyse, communication scientifique).</p>
+        </div>
+        <div class="formation-box">
+            <i class='bx bx-laptop'></i>
+            <h3>Master santé publique parcours Informatique biomédicale</h3>
+            <p>Le master en Informatique biomédicale est une formation interdisciplinaire qui se situe à la croisée de l’informatique, de la médecine et des sciences du vivant. 
+			   Son objectif est de former des spécialistes capables de concevoir, analyser et exploiter des outils numériques appliqués à la santé.</p>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- ############################# -->
+<!-- Section Contact->
+<!-- ############################# -->
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Me <span>Contacter</span></h2>
+    <form onsubmit="sendMail(); return false;">
+        <div class="input-box">
+            <input type="text" id="name" placeholder="Nom">
+            <input type="email" id="email" placeholder="Email">
+        </div>
+        <div class="input-box">
+            <input type="number" id="phone" placeholder="Téléphone">
+            <input type="text" id="subject" placeholder="Sujet">
+        </div>
+        <textarea id="message" cols="30" rows="10" placeholder="Message"></textarea>
+        <input type="submit" value="Envoyer" class="btn">
+    </form>
+</section>
+
+<script src="https://unpkg.com/scrollreveal"></script>
+
+
+<script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+  (function(){
+    emailjs.init("DST_XnHgWz8havNk6");
+  })();
+</script>
+
+    <script src="app.js"></script>
+</body>
+</html>
